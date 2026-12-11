@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Send Wish</title>
+   <link rel="stylesheet" href="src/wish.css">
+   <link rel="stylesheet" href="src/style.css">
+   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+   <script defer src="src/send-wish.js"></script>
+</head>
+
+<body>
+   <div class="wish-container">
+   <h1 class="title">Send Wish</h1>
+   <form id="wish-form">
+      <input type="hidden" name="contact_number">
+      <label for="sender-name">Name</label>
+      <input type="text" name="sender_name" id="sender-name" placeholder="Enter your name">
+      <label for="wish-message">Message</label>
+      <textarea name="wish_message" id="wish-message" cols="30" placeholder="Enter your wish" required></textarea>
+      <input type="submit" id="send-wish-btn" class="wish-me-btn" value="Send Wish">
+
+   </form>
+</div>
+
+</body>
+
+</html>
